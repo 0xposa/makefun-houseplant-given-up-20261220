@@ -5,8 +5,8 @@ Writes one line to entry.txt in the output directory
 """
 
 LINE = (
-    "Water me or don't — I've made peace with the windowsill, the dust, "
-    "and being called 'the green one' at your parties."
+    "Water me or don't — I've stopped leaning toward the light and "
+    "started leaning toward the compost; tell the fern I said nothing."
 )
 
 
