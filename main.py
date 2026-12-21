@@ -4,10 +4,7 @@ Writes one line to entry.txt in the output directory
 ($MAKEFUN_OUTPUT_DIR, default /output). Python stdlib only.
 """
 
-LINE = (
-    "Water me or don't — I've stopped leaning toward the light and "
-    "started leaning toward the compost; tell the fern I said nothing."
-)
+LINE = "Water me or don't — I've stopped leaning toward the light and started leaning toward the compost; tell the fern the windowsill is hers now."
 
 
 import os
